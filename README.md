@@ -1,72 +1,88 @@
-# Hi, I'm Rana Rabee
-I am a Computer Engineering (Robotics) student with a strong focus on computer systems, operating systems, computer architecture, and low-level programming, combined with exposure to AI, virtual reality, and embedded systems.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" alt="Rana Rabee, Computer Engineering student working on robotics, embedded systems and low-level software" width="100%">
+  </picture>
+</p>
 
-Throughout my studies, I developed a solid understanding of computing from both the hardware and software perspectives, starting from mathematical and logical foundations, moving through core computer science concepts, and advancing into system-level and real-time applications.
+## About me
 
----
+I'm a Computer Engineering student with a robotics specialisation, and I like working from the metal up: digital logic and microprocessors, operating systems and real-time constraints, embedded C, and the software that sits on top of all of it.
 
-## 🔹 Academic & Technical Background
+Most of what I build starts with a question about how a system actually behaves. How a scheduler orders processes. How a CPU executes one instruction. How a small robot decides it is about to drive off the edge of a table.
 
-### 🔹 Core Computer Science & Systems
-- Programming & Algorithms: Programming fundamentals, Algorithms, Data Structures, and Advanced Programming  
-- Operating Systems: Process management, scheduling concepts, synchronization, and real-time system constraints  
-- Computer Architecture: CPU organization, instruction execution, memory hierarchy, and microprocessor fundamentals  
-- Parallel & Real-Time Systems: Parallel processing concepts and real-time operating system behavior  
+## What I work on
 
-### 🔹 Hardware & Embedded Foundations
-- Logic Design & Electronics: Digital logic, electronic components, and system-level hardware understanding  
-- Microprocessors & Embedded Systems: Low-level interaction between hardware and software, embedded architectures, and control logic  
+- **Systems and low level**: operating system internals, scheduling and synchronisation, computer architecture, 8086 assembly
+- **Robotics and embedded**: sensors, motor control, line following, obstacle and edge detection, real-time behaviour on microcontrollers
+- **Perception and AI**: computer vision, pattern recognition, classical image processing pipelines
+- **Immersive and interactive**: XR development in Unity, spatial interaction and logic-driven experiences
 
-### 🔹 Data, Networks & Software Systems
-- Databases & Information Systems: Database systems, system analysis, and design methodologies  
-- Computer Networks & Security: Networking fundamentals and introductory information security concepts  
-- Internet Technologies: Web and network-based systems understanding  
+## Selected work
 
-### 🔹 AI, VR & Intelligent Systems Exposure
-- Artificial Intelligence, Machine Learning, Neural Networks  
-- Pattern Recognition, Computer Vision  
-- Virtual Reality concepts with emphasis on real-time performance and system-level constraints
+<table>
+<tr>
+<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-robot-dark.svg">
+  <img src="assets/proj-robot-light.svg" alt="Stylised illustration of an autonomous robot car" width="100%">
+</picture>
+<p><strong>Smart Line-Follower and Obstacle-Avoidance Robot</strong><br>
+An autonomous car built on microcontrollers with IR and distance sensing, plus edge detection so it stops instead of falling. Embedded C.</p>
+<p><a href="https://github.com/ranarabea/Smart-Line-Follower-and-Obstacle-Avoidance-Robot">Repository →</a></p>
+</td>
+<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-xr-dark.svg">
+  <img src="assets/proj-xr-light.svg" alt="Stylised illustration of an XR headset over a city skyline" width="100%">
+</picture>
+<p><strong>CPU City: XR Logic Assembly Challenge</strong><br>
+An XR experience that turns computer architecture into a place you walk through. Assemble AND, OR and NOT blocks to activate an ALU. Unity and the XR Interaction Toolkit.</p>
+<p><a href="https://github.com/ranarabea/CPU-City-XR-Logic-Assembly-Challenge-">Repository →</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-vision-dark.svg">
+  <img src="assets/proj-vision-light.svg" alt="Stylised illustration of a cell detection scanning frame" width="100%">
+</picture>
+<p><strong>Blood Cell Detection and Analysis</strong><br>
+A computer vision study comparing image processing techniques for finding red and white blood cells in microscopy images, evaluated on the BCCD dataset.</p>
+<p><a href="https://github.com/ranarabea/Blood-Cell-Detection-Analysis-using-Computer-Vision-BCCD-Dataset-">Repository →</a></p>
+</td>
+<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-8086-dark.svg">
+  <img src="assets/proj-8086-light.svg" alt="Stylised illustration of an 8086 processor with a signal waveform" width="100%">
+</picture>
+<p><strong>8086 Live 32-Bit Arithmetic Analyzer</strong><br>
+A full 32-bit arithmetic unit written in EMU8086 assembly: add, subtract, multiply and divide, with flag analysis and readable debug output.</p>
+<p><a href="https://github.com/ranarabea/8086-Live-32-Bit-Arithmetic-Analyzer">Repository →</a></p>
+</td>
+</tr>
+</table>
 
----
+**Also on GitHub:** operating systems labs on Linux in C, a VLSM and VLAN campus network design, parallel Tic-Tac-Toe in Java with virtual threads, a healthcare management web system, and algorithm work in Python. [See all repositories →](https://github.com/ranarabea?tab=repositories)
 
-## 🔹 Programming & Languages
-- C & C++: Core systems programming, memory management, and low-level logic  
-- Assembly (8086): Instruction-level execution, registers, flags, and arithmetic operations  
-- Python: System simulations, analysis, and educational tooling  
-- Java & C#: Object-oriented programming and software design concepts  
-- HTML, CSS, JavaScript: Web fundamentals and client-side logic  
+## Toolbox
 
-> Primary focus on C-based system-level programming and low-level execution concepts.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/chips-dark.svg">
+    <img src="assets/chips-light.svg" alt="C, C++, Python, Java, Assembly 8086, Linux, Unity XR, OpenCV, NumPy, HTML, CSS, JavaScript, Git" width="100%">
+  </picture>
+</p>
 
----
+## Currently
 
-## 🔹 Projects & Hands-On Work
-Across my coursework, I completed practical projects and labs for nearly every core subject, translating theoretical concepts into working implementations.
+Contributing to a private team project: an evidence-driven security platform with a Python and FastAPI backend and a React front end. My area is platform, security and integrations, which means Docker builds, CI security checks and the glue between services.
 
-These projects included:
-- Implementing algorithms and data structures with attention to correctness and efficiency  
-- OS-related labs involving processes, scheduling, synchronization, and real-time constraints  
-- Computer architecture and microprocessor projects focused on instruction execution, CPU behavior, and memory organization  
-- Embedded and real-time system projects emphasizing timing, control logic, and hardware–software interaction  
-- AI and VR-related projects, including a 3D game developed using Unity and C#, focusing on real-time behavior and performance considerations  
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <img src="assets/divider-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
-My projects prioritize deep system-level understanding over surface-level application development.
-
----
-
-What differentiates my learning approach is a strong focus on understanding how systems actually work internally, not just how to use them. I am particularly interested in the interaction between hardware and operating systems, low-level execution, and performance behavior.
-
----
-
-##  Currently Focusing On
-- Linux systems programming  
-- Low-level architecture concepts  
-- Operating systems internals and real-time behavior  
-
----
-
-##  Contact
--  Email: ranarabee843@gmail.com  
-- 🔗 LinkedIn: https://www.linkedin.com/in/rana-rabee-74bb95333
- 
-
+<p align="center"><sub>Open to robotics, embedded and systems work. The best way to reach me is here on GitHub.</sub></p>

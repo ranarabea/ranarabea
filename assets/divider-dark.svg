@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="26" viewBox="0 0 1200 26" role="presentation">
+<defs><linearGradient id="dD" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#A78BE0" stop-opacity="0"/><stop offset=".3" stop-color="#FF7E9E" stop-opacity=".85"/>
+<stop offset=".7" stop-color="#54D8C6" stop-opacity=".85"/><stop offset="1" stop-color="#A78BE0" stop-opacity="0"/></linearGradient></defs>
+<style>@keyframes f{to{stroke-dashoffset:-40}}</style>
+<path d="M40 13 H1160" stroke="url(#dD)" stroke-width="1.6" stroke-dasharray="10 8" style="animation:f 3.4s linear infinite"/>
+<circle cx="600" cy="13" r="3.4" fill="#FF7E9E"><animate attributeName="opacity" values=".4;1;.4" dur="2.8s" repeatCount="indefinite"/></circle>
+</svg>

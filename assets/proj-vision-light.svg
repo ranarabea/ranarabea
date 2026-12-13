@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" role="img" aria-label="Stylised illustration of cell detection with a scanning frame">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FBE6EC" stop-opacity=".3"/>
+ </linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+   <path d="M24 0 H0 V24" fill="none" stroke="#EAD9DF" stroke-width="1" opacity=".5"/>
+ </pattern>
+</defs>
+<style>@keyframes dash{to{stroke-dashoffset:-48}}@keyframes glow{0%,100%{opacity:.35}50%{opacity:.95}}</style>
+<rect width="480" height="270" rx="16" fill="url(#bg)"/>
+<rect width="480" height="270" rx="16" fill="url(#grid)" opacity=".45"/>
+
+<g stroke="#6A479B" stroke-width="2.2" fill="none">
+ <circle cx="168" cy="118" r="34" fill="#FFFFFF"/>
+ <circle cx="168" cy="118" r="14" fill="#DE4F73" fill-opacity=".35"/>
+ <circle cx="300" cy="150" r="30" fill="#FFFFFF"/>
+ <circle cx="300" cy="150" r="12" fill="#6A479B" fill-opacity=".3"/>
+ <circle cx="230" cy="196" r="24" fill="#FFFFFF"/>
+ <circle cx="230" cy="196" r="10" fill="#DE4F73" fill-opacity=".3"/>
+</g>
+<g stroke="#26998C" stroke-width="1.8" fill="none" opacity=".9">
+ <path d="M120 74 h-16 v16 M356 74 h16 v16 M120 206 h-16 v-16 M356 206 h16 v-16"/>
+</g>
+<g stroke="#DE4F73" stroke-width="1.6" opacity=".75">
+ <path d="M96 150 h-30 M414 96 h-30"/>
+</g>
+<rect x="96" y="40" width="288" height="190" rx="10" fill="none" stroke="#DE4F73" stroke-width="1.6" stroke-dasharray="9 7" opacity=".7" style="animation:dash 3s linear infinite"/>
+<path d="M60 232 H420" stroke="#EAD9DF" stroke-width="1.6" stroke-dasharray="4 8"/>
+<g fill="#6A479B" opacity=".5"><circle cx="392" cy="62" r="3"/><circle cx="70" cy="88" r="2.4"/></g>
+
+</svg>

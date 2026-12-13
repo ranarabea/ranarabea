@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" role="img" aria-label="Stylised illustration of an autonomous line-following robot car">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#201736"/><stop offset="1" stop-color="#4A2350" stop-opacity=".3"/>
+ </linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+   <path d="M24 0 H0 V24" fill="none" stroke="#352947" stroke-width="1" opacity=".5"/>
+ </pattern>
+</defs>
+<style>@keyframes dash{to{stroke-dashoffset:-48}}@keyframes glow{0%,100%{opacity:.35}50%{opacity:.95}}</style>
+<rect width="480" height="270" rx="16" fill="url(#bg)"/>
+<rect width="480" height="270" rx="16" fill="url(#grid)" opacity=".45"/>
+
+<g stroke="#A78BE0" stroke-width="2.4" fill="none" stroke-linecap="round">
+ <rect x="150" y="150" width="180" height="52" rx="16" fill="#201736"/>
+ <circle cx="190" cy="206" r="17"/><circle cx="290" cy="206" r="17"/>
+ <path d="M190 193 v26 M181 200 h18 M290 193 v26 M281 200 h18" stroke-width="1.8" opacity=".7"/>
+ <path d="M168 150 l-16-26 M312 150 l16-26" stroke-width="2"/>
+ <path d="M140 128 q12-16 26-6" stroke="#FF7E9E" stroke-width="2"/>
+ <path d="M340 128 q-12-16-26-6" stroke="#FF7E9E" stroke-width="2"/>
+ <circle cx="224" cy="172" r="5" fill="#FF7E9E" stroke="none"/>
+ <circle cx="256" cy="172" r="5" fill="#FF7E9E" stroke="none"/>
+</g>
+<g stroke="#54D8C6" stroke-width="1.6" fill="none" opacity=".8">
+ <path d="M212 118 q28-24 56 0" stroke-dasharray="6 8" style="animation:dash 2.4s linear infinite"/>
+ <path d="M198 104 q42-36 84 0" stroke-dasharray="6 10" style="animation:dash 2.4s linear infinite"/>
+</g>
+<path d="M60 232 H420" stroke="#352947" stroke-width="1.6" stroke-dasharray="4 8"/>
+<circle cx="400" cy="72" r="26" fill="none" stroke="#FF7E9E" stroke-width="1.6" opacity=".5"/>
+<path d="M388 72 h24 M400 60 v24" stroke="#FF7E9E" stroke-width="1.6" opacity=".5"/>
+
+</svg>

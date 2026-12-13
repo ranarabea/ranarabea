@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" role="img" aria-label="Stylised illustration of an 8086 microprocessor with a signal waveform">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FBE6EC" stop-opacity=".3"/>
+ </linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+   <path d="M24 0 H0 V24" fill="none" stroke="#EAD9DF" stroke-width="1" opacity=".5"/>
+ </pattern>
+</defs>
+<style>@keyframes dash{to{stroke-dashoffset:-48}}@keyframes glow{0%,100%{opacity:.35}50%{opacity:.95}}</style>
+<rect width="480" height="270" rx="16" fill="url(#bg)"/>
+<rect width="480" height="270" rx="16" fill="url(#grid)" opacity=".45"/>
+
+<g stroke="#6A479B" stroke-width="2.4" fill="#FFFFFF">
+ <rect x="186" y="76" width="108" height="108" rx="10"/>
+</g>
+<g stroke="#6A479B" stroke-width="1.8" opacity=".8">
+ <path d="M200 76 v-16"/><path d="M218 76 v-16"/><path d="M236 76 v-16"/><path d="M254 76 v-16"/><path d="M272 76 v-16"/><path d="M290 76 v-16"/>
+ <path d="M200 184 v16"/><path d="M218 184 v16"/><path d="M236 184 v16"/><path d="M254 184 v16"/><path d="M272 184 v16"/><path d="M290 184 v16"/>
+ <path d="M186 90 h-16"/><path d="M186 108 h-16"/><path d="M186 126 h-16"/><path d="M186 144 h-16"/><path d="M186 162 h-16"/><path d="M186 180 h-16"/>
+ <path d="M294 90 h16"/><path d="M294 108 h16"/><path d="M294 126 h16"/><path d="M294 144 h16"/><path d="M294 162 h16"/><path d="M294 180 h16"/>
+</g>
+<g fill="none" stroke="#DE4F73" stroke-width="2">
+ <path d="M240 106 h34 v20 h-34 v20 h34" stroke-linejoin="round"/>
+ <circle cx="240" cy="106" r="3.4" fill="#DE4F73"/>
+ <circle cx="274" cy="146" r="3.4" fill="#DE4F73"/>
+</g>
+<text x="240" y="166" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#6E6178">8086</text>
+<path d="M84 214 h70 v-14 h34 v22 h46 v-18 h40 v14 h58 v-20 h64" fill="none" stroke="#26998C" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 6" style="animation:dash 2.6s linear infinite"/>
+<path d="M84 236 H396" stroke="#EAD9DF" stroke-width="1.4" stroke-dasharray="4 8"/>
+
+</svg>
