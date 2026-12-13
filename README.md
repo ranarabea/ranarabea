@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" alt="Rana Rabee, Computer Engineering student working on robotics, embedded systems and low-level software" width="100%">
-  </picture>
+  <img src="assets/hero-dark.svg" alt="Rana Rabee, Computer Engineering student working on robotics, embedded systems and low-level software" width="100%">
 </p>
 
 ## About me
