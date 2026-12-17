@@ -2,6 +2,10 @@
   <img src="assets/hero-dark.svg" alt="Rana Rabee, Computer Engineering student working on robotics, embedded systems and low-level software" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://ranarabea.github.io"><strong>Portfolio</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ranarabea">@ranarabea</a>
+</p>
+
 ## About me
 
 I'm a Computer Engineering student with a robotics specialisation, and I like working from the metal up: digital logic and microprocessors, operating systems and real-time constraints, embedded C, and the software that sits on top of all of it.
