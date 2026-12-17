@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ranarabea.github.io"><strong>Portfolio</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ranarabea">@ranarabea</a>
+  <a href="https://ranarabea.github.io"><strong>Portfolio</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ranarabea">@ranarabea</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/rana-rabee843">LinkedIn</a>
 </p>
 
 ## About me
